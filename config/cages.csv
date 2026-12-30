@@ -1,0 +1,3 @@
+account_no,ibx,cage_id,label
+# account_no may be blank to use EQUINIX_ACCOUNT_NO from .env. cage_id = cage unique space id.
+,SV1,SV1:01:000000,example - replace me
